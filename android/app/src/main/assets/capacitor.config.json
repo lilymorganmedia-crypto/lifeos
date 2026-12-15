@@ -1,0 +1,9 @@
+{
+	"appId": "app.lifeos.mobile",
+	"appName": "LIFEOS",
+	"webDir": "dist",
+	"backgroundColor": "#0A0A0B",
+	"android": {
+		"allowMixedContent": false
+	}
+}
